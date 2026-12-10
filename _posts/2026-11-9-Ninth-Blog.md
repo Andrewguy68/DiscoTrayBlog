@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Blog Nine! JAVASCRIPT!"
+title: "Blog Eleven! JAVASCRIPT!"
 author: Drew Williams
 ---
 ### This weeks Issues!
